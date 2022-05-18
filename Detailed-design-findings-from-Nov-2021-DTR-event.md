@@ -1,7 +1,7 @@
 # Designs from other teams
 All teams were very generous and eager to share their designs.  So we took advantage of their generosity and documented a few things to consider for future events.
 
-- More powerful motors.  Our design used brushed DC motors while just about every other team utilized brushless DC motors (similar to ones found on racing quadcopters such as one shown here.  <img src = "https://[github.iu.edu/DTR/dtr](https://github.com/Pieman130/dtr_open)/blob/master/images/IMG_3611.jpg" width="400">
+- More powerful motors.  Our design used brushed DC motors while just about every other team utilized brushless DC motors (similar to ones found on racing quadcopters such as one shown here.  <img src = "https://github.com/Pieman130/dtr_open/blob/master/images/IMG_3611.jpg" width="400">
 
 - Brushless motors also require an esc. 
 <img src = "https://github.com/Pieman130/dtr_open/blob/master/images/IMG_3612.jpg" width="200">. 
