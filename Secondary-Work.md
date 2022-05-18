@@ -6,7 +6,7 @@ Current pinouts on Raspberry Pi are:
 
 ![](https://github.com/Pieman130/dtr_open/blob/master/images/Zero_Pins.jpg)
 
-Based on the state model from [here](https://github.iu.edu/DTR/dtr/wiki/Initial-Work) I have setup a shell python script that handles the top level state flow.  Using this state transition model
+Based on the state model from [here](https://github.com/Pieman130/dtr_open/wiki/Initial-Work) I have setup a shell python script that handles the top level state flow.  Using this state transition model
 
 ![](https://github.com/Pieman130/dtr_open/blob/master/images/program_flow.jpg)
 
