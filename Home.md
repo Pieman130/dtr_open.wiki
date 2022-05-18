@@ -16,21 +16,18 @@ GMU [Summer Event](https://github.iu.edu/DTR/dtr/blob/master/summer21.pdf) detai
 [GMU Youtube Page](https://www.youtube.com/channel/UCA2eN-ML3TrTLZIrRfBSE-Q)
  
 # Current Parts List
-[Parts List for round one](https://github.iu.edu/DTR/dtr/blob/master/files/Parts_List.xlsx)
-
-# OneDrive Folder for all things DTR
-[DTR](https://indiana-my.sharepoint.com/personal/swany_iu_edu/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fswany%5Fiu%5Fedu%2FDocuments%2Fdtr&originalPath=aHR0cHM6Ly9pbmRpYW5hLW15LnNoYXJlcG9pbnQuY29tLzpmOi9nL3BlcnNvbmFsL3N3YW55X2l1X2VkdS9FazhCNWpEcnpuRk9zRllvV2owRDg1VUJtQTd1WEJXRkVXYnNlOFgxSnl5bERnP3J0aW1lPVVYSUk5UkY2MlVn)
+[Parts List for round one](https://github.com/Pieman130/dtr_open/blob/master/files/Parts_List.xlsx)
 
 
 # Initial Work
-Based on UCLA and GMU we have started some initial work.  Which is being documented [here](https://github.iu.edu/DTR/dtr/wiki/Initial-Work).  This is just an initial start and not necessarily the final/optimal approach. 
+Based on UCLA and GMU we have started some initial work.  Which is being documented [here](https://github.com/Pieman130/dtr_open/wiki/Initial-Work).  This is just an initial start and not necessarily the final/optimal approach. 
 
 
 # October 20, 2021 Update
-With initial test blimp built, work has progressed with more updates [here](https://github.iu.edu/DTR/dtr/wiki/Secondary-Work)
+With initial test blimp built, work has progressed with more updates [here](https://github.com/Pieman130/dtr_open/wiki/Secondary-Work)
 
 # November 2021 DTR Event Complete
-## Detailed technical findings from the event are [documented here](https://github.iu.edu/DTR/dtr/wiki/Detailed-design-findings-from-Nov-2021-DTR-event).
+## Detailed technical findings from the event are [documented here](https://github.com/Pieman130/dtr_open/wiki/Detailed-design-findings-from-Nov-2021-DTR-event).
 ## Major takeaways are:
 - **Next event is scheduled for April 2022 at IU MESH again!**
 - Full autonomy that detects and captures a ball and takes it to the goal is really hard!  No team was able to autonomously perform all actions.  In most cases autonomy was used as station keeping while manual control was used to capture and score.
