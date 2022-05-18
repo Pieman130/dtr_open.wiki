@@ -4,13 +4,13 @@ Motors, servos, camera, and imu are all connected to the Raspberry Pi Zero.
 
 Current pinouts on Raspberry Pi are:
 
-![](https://github.iu.edu/DTR/dtr/blob/master/images/Zero_Pins.jpg)
+![](https://github.com/Pieman130/dtr_open/blob/master/images/Zero_Pins.jpg)
 
 Based on the state model from [here](https://github.iu.edu/DTR/dtr/wiki/Initial-Work) I have setup a shell python script that handles the top level state flow.  Using this state transition model
 
-![](https://github.iu.edu/DTR/dtr/blob/master/images/program_flow.jpg)
+![](https://github.com/Pieman130/dtr_open/blob/master/images/program_flow.jpg)
 
-The top level script is currently called [Blimpy](https://github.iu.edu/DTR/dtr/blob/master/prelim_scripts/blimpy.py) and is based on the [OODA loop model](https://en.wikipedia.org/wiki/OODA_loop).  The blimp makes a series of observations depending on its current state and based on the observations takes a specific action which is usually in the form of providing specific commands to the motors.
+The top level script is currently called [Blimpy](https://github.com/Pieman130/dtr_open/blob/master/prelim_scripts/blimpy.py) and is based on the [OODA loop model](https://en.wikipedia.org/wiki/OODA_loop).  The blimp makes a series of observations depending on its current state and based on the observations takes a specific action which is usually in the form of providing specific commands to the motors.
 
 The basic steps are as follows:
 1. At initial start, it checks for a connected joystick, if none is found it spins until it is connected
@@ -27,9 +27,9 @@ The structure is built but most of the observation and action functions are not 
 * Detect April tag has rudimentary detection capability but it has not been tested for distances greater than a few inches or if the camera is off center/slanted from the April tag
 * Nothing is implemented for target captured or target in range, but notionally we would have to determine how far we are from the object.  It might be possible to just do that with a color mask, but realistically will require a secondary sensor such as a range finder.
 * Camera position would affect how we determine if the target game ball is captured because we could run into the problem of the ball blocking the camera view so it couldn't find the goal shown in these two illustrations.
-![](https://github.iu.edu/DTR/dtr/blob/master/images/Front_mounted_camera.jpg)
+![](https://github.com/Pieman130/dtr_open/blob/master/images/Front_mounted_camera.jpg)
 Front mounted camera - easier to see if we have captured the ball, but would block the camera from detecting the goal and/or April tag
-![](https://github.iu.edu/DTR/dtr/blob/master/images/bottom_mounted_camera.jpg)
+![](https://github.com/Pieman130/dtr_open/blob/master/images/bottom_mounted_camera.jpg)
 Bottom mounted camera - could find the goal/April tag with game ball, but might be harder to determine when we have actually captured the ball.
 
 Other things that have not be implemented:
