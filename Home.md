@@ -1,7 +1,7 @@
 ## Next competition tentatively set for week of 18 April 2022
 
 # Rules
-[Current Approved Competition Rules](https://github.iu.edu/DTR/dtr/blob/master/rules/Defend%20the%20Republic%202022_Draft.docx)
+[Current Approved Competition Rules](https://github.iu.edu/DTR/dtr/blob/master/wiki/rules/Defend%20the%20Republic%202022_Draft.docx)
 
 # Other Teams
 
