@@ -13,3 +13,5 @@ Hoops will consist of one circle, square, and triangle in each end zone. These w
 ### Circle - Cut out of plywood, 36.5” inside diameter, 4” wide frame.
 ### Square – Cut out of plywood, 38” inside diameter, 4” wide frame.
 ### Equilateral Triangle – Cut out of plywood, positioned point down, inside leg length 55”, 4” wide frame.
+
+From the field, facing the goals, the triangle is on the left, the square is in the middle, and the circle is on the right.
